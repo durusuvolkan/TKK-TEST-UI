@@ -182,4 +182,3 @@ pytest tests -v
 Bu komut `tests/` dizinindeki tüm testleri (`test_checksum.py`, `test_axis_decode.py`, `test_frame_parser.py` vb.) otomatik olarak yürüterek sonuçları detaylıca raporlar.
 
 ---
-*Geliştiren ve Katkıda Bulunanlara teşekkür ederiz. DACO UI, kritik donanım testlerinizi optimize etmek için tasarlanmıştır.*
