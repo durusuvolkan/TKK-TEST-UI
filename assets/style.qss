@@ -1,0 +1,357 @@
+/* DACO UI — Neomorphic Koyu Tema
+   Base: #1E293B | Light shadow: #2D3F56 | Dark shadow: #111827
+   Raised: lighter top-left border, darker bottom-right border
+   Text: #E2E8F0 | Accent: #63B3ED | Success: #48BB78
+*/
+
+/* ── Genel ─────────────────────────────────────────────────────────────── */
+QWidget {
+    color: #E2E8F0;
+    font-family: "Inter", "Segoe UI", sans-serif;
+    font-size: 13px;
+    background-color: #1E293B;
+}
+
+QWidget#contentArea {
+    background-color: #1E293B;
+}
+
+/* ── Toolbar ─────────────────────────────────────────────────────────────── */
+QWidget#toolbarWidget {
+    background-color: #1E293B;
+    border-bottom: 1px solid #334155;
+}
+
+QLabel#toolbarLabel {
+    color: #94A3B8;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+QComboBox#portCombo, QComboBox#baudCombo {
+    background-color: #1E293B;
+    border-top: 2px solid #111827;
+    border-left: 2px solid #111827;
+    border-bottom: 2px solid #2D3F56;
+    border-right: 2px solid #2D3F56;
+    border-radius: 8px;
+    padding: 4px 10px;
+    color: #E2E8F0;
+}
+
+QComboBox#portCombo:focus, QComboBox#baudCombo:focus {
+    border: 2px solid #63B3ED;
+}
+
+QComboBox::drop-down {
+    border: none;
+    width: 20px;
+}
+
+QComboBox QAbstractItemView {
+    background-color: #243447;
+    border: 1px solid #334155;
+    selection-background-color: #63B3ED;
+    selection-color: #FFFFFF;
+    border-radius: 4px;
+}
+
+QComboBox#canCombo {
+    background-color: #1A2332;
+    border-top: 2px solid #111827;
+    border-left: 2px solid #111827;
+    border-bottom: 2px solid #2D3F56;
+    border-right: 2px solid #2D3F56;
+    border-radius: 9px;
+    padding: 6px 34px 6px 12px;
+    color: #E2E8F0;
+    font-weight: 600;
+    min-height: 28px;
+}
+
+QComboBox#canCombo:hover {
+    background-color: #243447;
+    border: 2px solid #4FD1C5;
+}
+
+QComboBox#canCombo:focus {
+    background-color: #243447;
+    border: 2px solid #63B3ED;
+}
+
+QComboBox#canCombo:disabled {
+    color: #64748B;
+    background-color: #1E293B;
+    border: 1px solid #334155;
+}
+
+QComboBox#canCombo::drop-down {
+    subcontrol-origin: padding;
+    subcontrol-position: top right;
+    width: 28px;
+    border-left: 1px solid #334155;
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+    background-color: #243447;
+}
+
+QComboBox#canCombo::down-arrow {
+    image: none;
+    width: 0;
+    height: 0;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-top: 6px solid #63B3ED;
+    margin-right: 8px;
+}
+
+/* ── Butonlar (neomorphic raised) ───────────────────────────────────────── */
+QPushButton {
+    background-color: #1E293B;
+    border-top: 2px solid #2D3F56;
+    border-left: 2px solid #2D3F56;
+    border-bottom: 2px solid #111827;
+    border-right: 2px solid #111827;
+    border-radius: 10px;
+    padding: 5px 14px;
+    color: #E2E8F0;
+    font-weight: 500;
+}
+
+QPushButton:hover {
+    background-color: #243447;
+}
+
+QPushButton:pressed {
+    background-color: #1A2332;
+    border-top: 2px solid #111827;
+    border-left: 2px solid #111827;
+    border-bottom: 2px solid #2D3F56;
+    border-right: 2px solid #2D3F56;
+}
+
+QPushButton:disabled {
+    color: #475569;
+    background-color: #1E293B;
+}
+
+QPushButton#connectBtn {
+    background-color: #1E293B;
+    color: #48BB78;
+    font-weight: bold;
+    border-top: 2px solid #2D3F56;
+    border-left: 2px solid #2D3F56;
+    border-bottom: 2px solid #111827;
+    border-right: 2px solid #111827;
+}
+
+QPushButton#connectBtn:checked {
+    color: #FC8181;
+    background-color: #1A2332;
+    border-top: 2px solid #111827;
+    border-left: 2px solid #111827;
+    border-bottom: 2px solid #2D3F56;
+    border-right: 2px solid #2D3F56;
+}
+
+QPushButton#recordBtn {
+    color: #FC8181;
+}
+
+QPushButton#recordBtn:checked {
+    background-color: #1A2332;
+    border-top: 2px solid #111827;
+    border-left: 2px solid #111827;
+    border-bottom: 2px solid #2D3F56;
+    border-right: 2px solid #2D3F56;
+}
+
+QPushButton#iconBtn, QPushButton#themeBtn {
+    background-color: transparent;
+    border: none;
+    color: #94A3B8;
+    font-size: 16px;
+}
+
+QPushButton#iconBtn:hover, QPushButton#themeBtn:hover {
+    background-color: #243447;
+    border-radius: 22px;
+    color: #E2E8F0;
+}
+
+QPushButton#dangerBtn {
+    color: #FC8181;
+    border-top: 2px solid #2D3F56;
+    border-left: 2px solid #2D3F56;
+    border-bottom: 2px solid #111827;
+    border-right: 2px solid #111827;
+}
+
+QPushButton#startBtn {
+    color: #48BB78;
+    font-weight: bold;
+}
+
+QPushButton#nextBtn {
+    color: #63B3ED;
+}
+
+QPushButton#cancelBtn {
+    color: #F6AD55;
+}
+
+/* ── Panel ve çerçeveler ────────────────────────────────────────────────── */
+QFrame#panelFrame {
+    background-color: #1E293B;
+    border-top: 2px solid #2D3F56;
+    border-left: 2px solid #2D3F56;
+    border-bottom: 2px solid #111827;
+    border-right: 2px solid #111827;
+    border-radius: 12px;
+}
+
+QFrame#hRule {
+    color: #334155;
+}
+
+QFrame#vRule {
+    color: #334155;
+}
+
+/* ── Status bar ─────────────────────────────────────────────────────────── */
+QWidget#statusBar {
+    background-color: #1E293B;
+    border-top: 1px solid #334155;
+}
+
+QLabel#statusLabel {
+    color: #94A3B8;
+    font-size: 11px;
+}
+
+QLabel#statusValue {
+    color: #E2E8F0;
+    font-size: 12px;
+    font-family: "JetBrains Mono", "Consolas", monospace;
+    font-weight: bold;
+}
+
+QLabel#errorLabel {
+    color: #FC8181;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+QFrame#statusSep {
+    color: #334155;
+}
+
+/* ── Kalibrasyon / Değer etiketleri ────────────────────────────────────── */
+QLabel#sectionTitle {
+    color: #63B3ED;
+    font-weight: bold;
+    font-size: 13px;
+    padding: 4px 0;
+}
+
+QLabel#calibStateLabel {
+    color: #E2E8F0;
+    background-color: #1A2332;
+    border-top: 2px solid #111827;
+    border-left: 2px solid #111827;
+    border-bottom: 2px solid #2D3F56;
+    border-right: 2px solid #2D3F56;
+    border-radius: 8px;
+    padding: 6px;
+    font-size: 12px;
+}
+
+QLabel#calibValue {
+    color: #4FD1C5;
+    font-family: "JetBrains Mono", "Consolas", monospace;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* ── GroupBox (neomorphic raised) ──────────────────────────────────────── */
+QGroupBox {
+    background-color: #1E293B;
+    border-top: 2px solid #2D3F56;
+    border-left: 2px solid #2D3F56;
+    border-bottom: 2px solid #111827;
+    border-right: 2px solid #111827;
+    border-radius: 12px;
+    margin-top: 14px;
+    padding: 8px;
+    color: #94A3B8;
+    font-size: 11px;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    left: 12px;
+    color: #63B3ED;
+    font-weight: bold;
+}
+
+/* ── Tab widget ─────────────────────────────────────────────────────────── */
+QTabWidget#rightTabs::pane {
+    background-color: #1E293B;
+    border-top: 2px solid #2D3F56;
+    border-left: 2px solid #2D3F56;
+    border-bottom: 2px solid #111827;
+    border-right: 2px solid #111827;
+    border-radius: 8px;
+}
+
+QTabBar::tab {
+    background-color: #1E293B;
+    border: none;
+    padding: 8px 16px;
+    color: #94A3B8;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    margin-right: 2px;
+}
+
+QTabBar::tab:selected {
+    background-color: #1A2332;
+    color: #63B3ED;
+    font-weight: bold;
+    border-top: 2px solid #111827;
+    border-left: 2px solid #111827;
+    border-right: 2px solid #2D3F56;
+}
+
+QTabBar::tab:hover:!selected {
+    background-color: #243447;
+    color: #E2E8F0;
+}
+
+/* ── Splitter ───────────────────────────────────────────────────────────── */
+QSplitter::handle {
+    background-color: #334155;
+    width: 2px;
+}
+
+/* ── ScrollBar ──────────────────────────────────────────────────────────── */
+QScrollBar:vertical {
+    background: #1E293B;
+    width: 10px;
+    border-radius: 5px;
+}
+
+QScrollBar::handle:vertical {
+    background: #475569;
+    border-radius: 5px;
+    min-height: 20px;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0;
+}
+
+/* ── Separator ──────────────────────────────────────────────────────────── */
+QFrame[frameShape="4"], QFrame[frameShape="5"] {
+    color: #334155;
+}

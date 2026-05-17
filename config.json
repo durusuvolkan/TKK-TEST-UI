@@ -1,0 +1,17 @@
+{
+    "serial": {
+        "default_baud": 115200,
+        "timeout": 0.05,
+        "validate_checksum": true
+    },
+    "display": {
+        "joystick_trail_length": 60,
+        "graph_window": 200
+    },
+    "recording": {
+        "output_dir": "recordings"
+    },
+    "calibration": {
+        "ack_timeout_ms": 2000
+    }
+}

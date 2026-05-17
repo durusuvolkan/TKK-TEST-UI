@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "daco-ui"
+version = "0.1.0"
+description = "TKK Test Yazılımı — PySide6 tabanlı STM32 joystick test arayüzü"
+requires-python = ">=3.10"
+dependencies = [
+    "PySide6>=6.7",
+    "pyserial>=3.5",
+    "python-can>=4.3",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8",
+    "pytest-qt>=4",
+    "ruff>=0.4",
+    "mypy>=1.10",
+]
+
+[project.scripts]
+daco-ui = "main:main"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+ignore = ["E501"]
+
+[tool.mypy]
+python_version = "3.10"
+ignore_missing_imports = true
